@@ -1,0 +1,21 @@
+# 密钥
+secrets.json
+*.key
+*-API.txt
+
+# 运行时产物（含真实考题与答案，绝不要提交）
+questions*.json
+answers-*.json
+answers-cx*.json
+answers-cx*.md
+answers-cx*.prompt.md
+*.backup.json
+backup/
+
+# 浏览器配置（含登录凭据）
+edge-profile/
+
+# 构建产物
+oss/
+.selftest/
+node_modules/
