@@ -1,0 +1,33 @@
+{
+  "_howto": "题号 no + 答案。选择题用 value（选项字母，或 true/false），文本题用 text。",
+  "_multiBlank": "多个空的填空题，text 必须是数组，长度等于空数。",
+  "_multiChoice": "多选题的 value 必须是数组，如 [\"A\",\"C\"]。",
+  "answers": [
+    {
+      "no": 1,
+      "value": "B"
+    },
+    {
+      "no": 2,
+      "value": "false"
+    },
+    {
+      "no": 3,
+      "text": "单个空的答案"
+    },
+    {
+      "no": 4,
+      "text": [
+        "第1空的答案",
+        "第2空的答案"
+      ]
+    },
+    {
+      "no": 5,
+      "value": [
+        "A",
+        "C"
+      ]
+    }
+  ]
+}
