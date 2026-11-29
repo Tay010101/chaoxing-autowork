@@ -64,8 +64,8 @@ cd chaoxing-autowork
 | 占位符 | 含义 | 出现在哪些文件 | 举例 |
 |---|---|---|---|
 | `{{REPO_DIR}}` | 本仓库在你机器上的**绝对路径** | `skill/SKILL.md`、`chaoxing/WORKFLOW.md`、`chaoxing/ARCHITECTURE.md`、`chaoxing/LOGBOOK.md`、`cdp.mjs`、`chaoxing/lib.mjs` | `D:\tools\chaoxing-autowork` |
-| `{{AGENT_SKILLS_DIR}}` | 你的 agent 存放技能的目录 | `skill/SKILL.md`、`skill/validate-skill.mjs` | `C:\Users\you\.hermes\skills` |
-| `{{AGENT_HOME}}` | 你的 agent 安装根目录 | `skill/SKILL.md`、`skill/validate-skill.mjs` | `C:\Users\you\.hermes` |
+| `{{AGENT_SKILLS_DIR}}` | 你的 agent 存放技能的目录 | `skill/SKILL.md`、`skill/validate-skill.mjs` | `%USERPROFILE%\.hermes\skills` |
+| `{{AGENT_HOME}}` | 你的 agent 安装根目录 | `skill/SKILL.md`、`skill/validate-skill.mjs` | `%USERPROFILE%\.hermes` |
 | `{{COPYRIGHT_HOLDER}}` | LICENSE 里的版权人 | `LICENSE` | 你的名字或 GitHub ID |
 
 **一键替换**（把 `D:\tools\chaoxing-autowork` 换成你的实际路径后执行）：
